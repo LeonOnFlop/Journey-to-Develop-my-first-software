@@ -1,1 +1,6 @@
-
+*.rbxl
+*.rbxlx
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
